@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoKampus Volunteer Day</title>
+  <link rel="stylesheet" href="lab7_ExerA.css">
+</head>
+
+  <!-- Error 1 (Line 8): .banner used position: static instead of position: relative, preventing .banner-text from positioning over the banner. -->
+  <!-- Error 2 (Line 12): .banner-text used rgb(0, 0, 0) instead of rgba(...) for a semi-transparent background. -->
+  <!-- Error 3 (Line 32): Button had id="join" while JavaScript queried id="Join". -->
+  <!-- Error 4 (Line 39): getElementsByClassName("slides") did not match HTML class="slide". -->
+  <!-- Error 5 (Line 41): slides[1].style.display = "none" hid index 1 instead of slides[i]. -->
+  <!-- Error 6 (Line 46): setTimeout(showSlides(), 3000) called showSlides() immediately instead of passing the function reference. -->
+  <!-- Error 7 (Line 54): style.width = progress lacked "%" unit. -->
+  <!-- Error 8 (Line 58): querySelector("collapsible") missed the "." class selector. -->
+  <!-- Error 9 (Line 61): panel.style.display = "block" used assignment (=) instead of strict equality (===). -->
+<body>
+  <nav class="sidenav" aria-label="Page sections">
+    <a href=".banner-section">Banner</a>
+    <a href=".slideshow-section">Slideshow</a>
+    <a href=".registration-section">Registration</a>
+    <a href=".faq-section">FAQ</a>
+  </nav>
+
+  <main class="main-content">
+    <section id="banner-section">
+      <div class="banner">
+        <img src="banner.jpg" alt="Students cleaning the beach">
+        <h1 class="banner-text">EcoKampus Volunteer Day</h1>
+      </div>
+    </section>
+
+    <section id="slideshow-section">
+      <h2>Event Highlights</h2>
+      <div class="slide"><img src="photo1.jpg" alt="Beach clean-up"></div>
+      <div class="slide"><img src="photo2.jpg" alt="Tree planting"></div>
+      <div class="slide"><img src="photo3.jpg" alt="Recycling booth"></div>
+    </section>
+
+    <section id="registration-section">
+      <h2>Volunteer Registration Progress</h2>
+      <div class="progress-container">
+        <div class="progress-bar" id="bar">0%</div>
+      </div>
+      <p id="progress-status" aria-live="polite">0% completed</p>
+      <div class="button-group">
+        <button type="button" id="Join">Join as Volunteer</button>
+        <button type="button" id="reset-btn">Reset</button>
+      </div>
+    </section>
+
+    <section id="faq-section">
+      <h2>Frequently Asked Questions</h2>
+
+      <button type="button" class="collapsible">Who can join?</button>
+      <div class="content"><p>All UMT students are welcome.</p></div>
+
+      <button type="button" class="collapsible">Do I need to bring my own gloves and water bottle?</button>
+      <div class="content"><p>Reusable water bottles are encouraged; gardening and clean-up gloves are provided at check-in.</p></div>
+
+      <button type="button" class="collapsible">Will e-certificates or volunteer hours be given?</button>
+      <div class="content"><p>Yes, registered participants who complete the session receive volunteer hours and an e-certificate.</p></div>
+    </section>
+  </main>
+  <script src="lab7_ExerA.js"></script>
+</body>
+</html>

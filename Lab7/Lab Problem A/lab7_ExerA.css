@@ -1,0 +1,164 @@
+/* Global page styling and smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  color: #1f2933;
+  background-color: #f9fbfa;
+}
+
+/* Fixed vertical side navigation */
+.sidenav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 190px;
+  height: 100%;
+  background-color: #1b4332;
+  padding-top: 24px;
+  box-sizing: border-box;
+  z-index: 100;
+}
+
+.sidenav a {
+  display: block;
+  padding: 12px 18px;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.25s ease, padding-left 0.25s ease;
+}
+
+.sidenav a:hover,
+.sidenav a:focus {
+  background-color: #2d6a4f;
+  padding-left: 24px;
+}
+
+/* Main content area shifted right so fixed sidebar never overlaps content */
+.main-content {
+  margin-left: 190px;
+  padding: 20px;
+}
+
+section {
+  margin-bottom: 36px;
+}
+
+/* Banner styling and centered semi-transparent overlay */
+.banner {
+  position: relative;
+}
+
+.banner img {
+  display: block;
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.banner-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  margin: 0;
+  color: #ffffff;
+  padding: 12px 24px;
+  background-color: rgba(0, 0, 0, 0.58);
+  border-radius: 6px;
+  text-align: center;
+}
+
+/* Slideshow styling */
+.slide {
+  display: none;
+}
+
+.slide img {
+  display: block;
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+/* Registration progress bar styling */
+.progress-container {
+  background-color: #e0e0e0;
+  height: 26px;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  background-color: #4caf50;
+  height: 100%;
+  width: 0%;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 14px;
+  line-height: 26px;
+  text-align: center;
+  transition: width 0.3s ease;
+}
+
+.button-group {
+  margin-top: 12px;
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  cursor: pointer;
+  padding: 9px 16px;
+  border: none;
+  border-radius: 5px;
+  background-color: #2d6a4f;
+  color: #ffffff;
+  font-size: 14px;
+}
+
+button:hover:not(:disabled) {
+  background-color: #1b4332;
+}
+
+button:disabled {
+  background-color: #9e9e9e;
+  cursor: not-allowed;
+}
+
+/* FAQ collapsible sections */
+.collapsible {
+  width: 100%;
+  text-align: left;
+  margin-top: 10px;
+  background-color: #e8f0ec;
+  color: #1b4332;
+  font-weight: bold;
+}
+
+.collapsible:hover {
+  background-color: #d4e4dc;
+}
+
+.content {
+  display: none;
+  padding: 10px 14px;
+  background-color: #f1f1f1;
+  border-left: 3px solid #4caf50;
+}
+
+/* Responsive layout for smaller screens */
+@media (max-width: 768px) {
+  .sidenav {
+    width: 140px;
+  }
+
+  .main-content {
+    margin-left: 140px;
+  }
+}
