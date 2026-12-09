@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KampusFit Club Membership</title>
+  <link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+<body>
+  <nav class="side-nav">
+    <a href="#top-banner">Home</a>
+    <a href="#about">About</a>
+    <a href="#coach">Coach</a>
+    <a href="#join">Join</a>
+  </nav>
+  <div class="page-wrapper">
+    <header id="top-banner" class="hero-banner">
+      <img src="kampusfit-banner.jpg" alt="Students exercising together in a campus field">
+      <div class="hero-overlay">
+        <h1>KampusFit Club</h1>
+        <p class="tagline">Don't Miss Opportunity to Train Together on Campus</p>
+      </div>
+    </header>
+
+    <main>
+      <section id="about" class="section-box">
+        <h2>About KampusFit</h2>
+        <p>
+          KampusFit is a fitness community open to beginners especially for universitiy students. 
+          We host weekly strength training, outdoor runs, and forum nutrition sessions
+          on the university schedules.
+        </p>
+      </section>
+
+      <section id="coach" class="section-box">
+        <h2>Meet the Coach</h2>
+        <article class="coach-card">
+          <img src="coach-profile.jpg" alt="Picture of Coach Mike Tyson" class="coach-avatar">
+          <h3><strong>Mike Tyson</strong> <hr></h3>
+          <p class="coach-role">Fitness &amp; Boxing Coach </p>
+          <p class="coach-bio">
+            Known as <em>Iron Mike</em>, he finished with 50 wins, including 44 knockouts, and became undisputed heavyweight champion from 1987 to 1990.
+            Boxing specialist with 27 years of experience coaching
+            athletes in the most terrifying and effective ways. Mike is passionate about helping students achieve their fitness goals
+          </p>
+          <div class="social-links">
+            <a href="https://instagram.com/miketyson/" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="https://youtube.com/miketyson" target="_blank" rel="noopener noreferrer">YouTube</a>
+            <a href="https://facebook.com/in/miketyson" target="_blank" rel="noopener noreferrer">Facebook</a>
+          </div>
+         <a href="#join" class="contact-btn">Contact</a>
+        </article>
+      </section>
+
+      <section id="join" class="join-section">
+        <div class="form-card">
+          <h2>Join KampusFit</h2>
+
+          <div class="form-progress-wrapper">
+            <div class="form-progress-track">
+              <div id="form-progress-bar" class="form-progress-fill"></div>
+            </div>
+            <p id="form-progress-text" aria-live="polite">0% completed</p>
+          </div>
+
+          <form id="membership-form">
+            <div class="form-group">
+              <label for="full-name">Full Name:</label>
+              <input type="text" id="full-name" name="fullName" class="track-field" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">E-mail Address:</label>
+              <input type="email" id="email" name="email" class="track-field" required>
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number:</label>
+              <input type="tel" id="phone" name="phone" class="track-field" required>
+            </div>
+
+            <div class="form-group">
+              <label for="activity">Preferred Activity</label>
+              <select id="activity" name="activity" class="track-field" required>
+                <option value="">--Choose your preferences--</option>
+                <option value="ironman">Ironman Workouts</option>
+                <option value="strength">Strength &amp; Cardio Trainings</option>
+                <option value="running">Sunrise Campus Run</option>
+                <option value="mobility">Special Push-up Workouts</option>
+              </select>
+            </div>
+
+            <button type="submit" class="submit-btn">Submit Membership</button>
+          </form>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="lab7_ExerB.js"></script>
+</body>
+</html>
